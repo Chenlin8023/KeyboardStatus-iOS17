@@ -1,0 +1,15 @@
+# 构建输入：原版 1.4.48 rootless deb（不随仓库分发）
+KeyboardStatusEnhance/vendor/
+KeyboardStatusEnhance/out/
+KeyboardStatusQQ/out/
+
+# Theos build artifacts
+.theos/
+packages/
+KeyboardStatusEnhance/.theos/
+KeyboardStatusEnhance/packages/
+KeyboardStatusQQ/.theos/
+KeyboardStatusQQ/packages/
+
+*.deb
+*.dSYM/

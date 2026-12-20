@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Filter</key>
+	<dict>
+		<key>Classes</key>
+		<array>
+			<string>UIKeyboardDockView</string>
+		</array>
+		<key>Bundles</key>
+		<array>
+			<string>com.tencent.wetype.keyboard</string>
+			<string>com.sogou.sogouinput.BaseKeyboard</string>
+		</array>
+		<key>Executables</key>
+		<array>
+			<string>wxkb_plugin</string>
+			<string>com.sogou.sogouinput.BaseKeyboard</string>
+			<string>SogouInputKeyboard</string>
+			<string>BaseKeyboard</string>
+			<string>SogouKeyboard</string>
+			<string>BaiduInputMethod</string>
+		</array>
+		<key>Mode</key>
+		<string>Any</string>
+	</dict>
+</dict>
+</plist>

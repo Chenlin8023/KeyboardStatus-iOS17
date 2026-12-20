@@ -1,0 +1,14 @@
+Package: com.wacljcr.keyboardstatus.qq
+Name: 键盘下方状态（Fools 注入版）
+Version: 0.1.1
+Architecture: iphoneos-arm64
+Section: Tweaks
+Priority: optional
+Maintainer: local
+Author: local
+Depends: firmware (>= 15.0)
+Description: 键盘下方状态 Fools 注入版 dylib（免 substrate，按应用注入，不限 QQ）。
+ 本包是载体包：安装后把 KeyboardStatusQQ.dylib 放到 /var/mobile/Documents/KeyboardStatusQQ/，
+ 用 TrollFools / JailFools 注入目标 App（QQ、银行类、巨魔应用等 tweak 注入不生效的 App），
+ 冷启动目标 App 生效。不需要 rootless 转换器。
+ 设置入口：打开键盘后工具条最右侧齿轮，或在空格下方 dock 区域双指双击（不是在其他界面双击）。

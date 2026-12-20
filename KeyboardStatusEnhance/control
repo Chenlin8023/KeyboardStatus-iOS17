@@ -1,0 +1,10 @@
+Package: com.wacljcr.keyboardstatus.ext
+Name: KeyboardStatusExt
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Priority: optional
+Maintainer: local
+Author: local
+Depends: firmware (>= 15.0)
+Description: KeyboardStatus third-party keyboard extension (diagnostic test build)

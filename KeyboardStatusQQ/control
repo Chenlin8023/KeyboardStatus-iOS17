@@ -1,0 +1,10 @@
+Package: com.wacljcr.keyboardstatus.qq
+Name: 键盘下方状态（Fools 注入版）
+Version: 0.1.1
+Architecture: iphoneos-arm64
+Section: Tweaks
+Priority: optional
+Maintainer: local
+Author: local
+Depends: firmware (>= 15.0)
+Description: KeyboardStatus Fools injection dylib (standalone, no CydiaSubstrate dependency; any app, not QQ-only).

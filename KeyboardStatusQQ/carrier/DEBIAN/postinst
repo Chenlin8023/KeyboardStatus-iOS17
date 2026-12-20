@@ -1,0 +1,23 @@
+#!/bin/bash
+set -u
+DEST=/var/mobile/Documents/KeyboardStatusQQ
+mkdir -p "$DEST" 2>/dev/null
+SRC=""
+for p in \
+    /usr/lib/KeyboardStatusQQ/KeyboardStatusQQ.dylib \
+    /.jbroot/usr/lib/KeyboardStatusQQ/KeyboardStatusQQ.dylib \
+    /var/jb/usr/lib/KeyboardStatusQQ/KeyboardStatusQQ.dylib ; do
+    if [ -f "$p" ]; then SRC="$p"; break; fi
+done
+if [ -n "$SRC" ]; then
+    cp -f "$SRC" "$DEST/KeyboardStatusQQ.dylib" 2>/dev/null
+    chmod 644 "$DEST/KeyboardStatusQQ.dylib" 2>/dev/null
+fi
+for p in /usr/lib/KeyboardStatusQQ/README.txt /.jbroot/usr/lib/KeyboardStatusQQ/README.txt /var/jb/usr/lib/KeyboardStatusQQ/README.txt; do
+    if [ -f "$p" ]; then cp -f "$p" "$DEST/" 2>/dev/null; break; fi
+done
+chown -R mobile:mobile "$DEST" 2>/dev/null
+chmod 755 "$DEST" 2>/dev/null
+echo "KeyboardStatus Fools 注入版已安装：$DEST/KeyboardStatusQQ.dylib"
+echo "用 TrollFools / JailFools 注入目标 App（不限 QQ）后冷启动目标 App。"
+exit 0
